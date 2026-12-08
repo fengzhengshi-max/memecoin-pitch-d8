@@ -5,7 +5,7 @@ writes an invented memecoin name with a one-sentence pitch for it.
 
 ## The pitch
 
-> Baghold ($BAG): the official coin of everyone still holding — no roadmap, no utility, just a whitepaper that reads 'we'll see' and a Discord full of diamond hands.
+> Baghold ($BAG): the official coin of everyone still holding — no roadmap, no utility, just a whitepaper that reads 'we'll see' and a Discord of diamond hands.
 
 Why this one: the name is short, strange and instantly repeatable — every
 crypto trader knows a bagholder — and the pitch pays it off in one beat
