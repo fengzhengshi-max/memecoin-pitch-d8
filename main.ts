@@ -3,9 +3,12 @@ import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 // A made-up memecoin: a name strangers would repeat the next day, plus a
 // one-sentence pitch delivered with a straight face. The name and the pitch
 // need each other — Baghold only works because the pitch is the coin taking
-// its own bagholding seriously, whitepaper and all.
+// its own bagholding seriously, whitepaper and all. Second draft: the first
+// draft ended on the whitepaper and left the community out; adding "a
+// Discord full of diamond hands" gives the pitch its mock use case — the
+// holders are the product — and lands the joke in one more beat.
 const ENTRY =
-  "Baghold ($BAG): the official coin of everyone still holding — no roadmap, no utility, just a whitepaper that reads 'we'll see'.";
+  "Baghold ($BAG): the official coin of everyone still holding — no roadmap, no utility, just a whitepaper that reads 'we'll see' and a Discord of diamond hands.";
 
 const MIN_CHARS = 1;
 const MAX_CHARS = 160;
